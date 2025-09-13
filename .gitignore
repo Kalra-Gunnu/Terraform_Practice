@@ -1,0 +1,7 @@
+# Ignore terraform state and variable files
+*.tfvars
+terraform.tfstate
+terraform.tfstate.backup
+
+# Ignore environment files
+.env

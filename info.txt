@@ -1,0 +1,22 @@
+Configuration Drift: Difference between intended config and actual config
+
+Terraform: HCL/JSON
+ARM: JSON
+Chef: Ruby
+Puppet: Ruby
+SaltStack: Python
+Ansible: YAML
+Docker: YAML
+
+
+terraform has 3 stages:
+INIT: terraform init
+PLAN: terraform plan <-out=plan_name>
+APPLY: terraform apply <plan_name>
+
+
+variables.tf is just a definition file. It is used for Documentation, Schema Verification and Validation purpose
+Actual values are in terraform.tfvars
+
+if you need to create something use reource. Else use data
+
